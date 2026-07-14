@@ -10,30 +10,30 @@ management, data structures, and advanced language features.
 ## Progress
 
 ### Module 1: Introduction to Programming
-- [ ] Lesson 1: Programming Concepts
-- [ ] Lesson 2: Structured Thinking
-- [ ] Lesson 3: Basic Program Structures
-- [ ] Lesson 4: The C Programming Language
-- [ ] Lesson 5: Basic Elements of a Program
-- [ ] Lesson 6: Interactive Program
-- [ ] Lesson 7: Program Design
+- [x] Lesson 1: Programming Concepts
+- [x] Lesson 2: Structured Thinking
+- [x] Lesson 3: Basic Program Structures
+- [x] Lesson 4: The C Programming Language
+- [x] Lesson 5: Basic Elements of a Program
+- [x] Lesson 6: Interactive Program
+- [x] Lesson 7: Program Design
 
 ### Module 2: Structured Programming
-- [ ] Lesson 8: If Statement
-- [ ] Lesson 9: Expressions
-- [ ] Lesson 10: While Loop
-- [ ] Lesson 11: For Loop
-- [ ] Lesson 12: Arrays
-- [ ] Lesson 13: Do...while Loop
+- [x] Lesson 8: If Statement
+- [x] Lesson 9: Expressions
+- [x] Lesson 10: While Loop
+- [x] Lesson 11: For Loop
+- [x] Lesson 12: Arrays
+- [x] Lesson 13: Do...while Loop
 
 ### Module 3: Modular Programming
-- [ ] Lesson 14: Functions
-- [ ] Lesson 15: Global Variables
-- [ ] Lesson 16: Switch...case
+- [x] Lesson 14: Functions
+- [x] Lesson 15: Global Variables
+- [x] Lesson 16: Switch...case
 
 ### Module 4: Data Structures
-- [ ] Lesson 17: Strings
-- [ ] Lesson 18: Records (Structs)
+- [x] Lesson 17: Strings
+- [x] Lesson 18: Records (Structs)
 - [ ] Lesson 19: Files
 - [ ] Lesson 20: Pointer Variables
 - [ ] Lesson 21: Multidimensional Arrays
