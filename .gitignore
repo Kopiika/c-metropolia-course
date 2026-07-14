@@ -1,0 +1,19 @@
+# Compiled binaries
+*.o
+*.out
+*.exe
+a.out
+
+# Build directories
+build/
+bin/
+examples/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
